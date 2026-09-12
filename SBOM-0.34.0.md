@@ -1,5 +1,3 @@
-# SBOM 0.34.0
-
 Every dependency **Radd 0.34.0** ships: 1074 components, catalogued by `syft 1.51.0` when the tag was built, rendered from the two CycloneDX documents attached to [the release](https://git.radd-hq.com/Radd/Radd/releases/tag/v0.34.0).
 
 Two documents, because no single scan sees the whole product: the runtime image carries the BUILT web bundle, so cataloguing it finds Debian, Python and the Rust crates read out of binaries — and never the npm tree, which is catalogued separately from `web/package-lock.json` (production dependencies only).

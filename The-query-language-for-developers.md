@@ -1,5 +1,3 @@
-# The query language for developers
-
 SLQ is Radd's text query language. Two dialects share one grammar: **items**
 (`GET /items`, saved views) and **worklog** (the timesheet).
 

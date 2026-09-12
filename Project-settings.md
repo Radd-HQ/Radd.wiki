@@ -1,5 +1,3 @@
-# Project settings
-
 Project settings hold the configuration for one project: its workflow,
 access, types, releases, and more. Open them at **Settings** on the
 project, or at `/p/<project key>/settings`. There are nine sections.

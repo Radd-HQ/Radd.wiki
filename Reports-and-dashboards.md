@@ -1,5 +1,3 @@
-# Reports and dashboards
-
 Reports are read-only charts computed from an item's history, on a
 project's own page or server-wide. Dashboards let you assemble your own
 page of report and query widgets.

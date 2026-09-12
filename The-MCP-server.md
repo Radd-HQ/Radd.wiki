@@ -1,5 +1,3 @@
-# The MCP server
-
 Radd embeds an MCP (Model Context Protocol) server, so an agent can
 authenticate with an ordinary API token and drive the tracker directly. It
 grants an agent nothing more than its principal could already do over REST.

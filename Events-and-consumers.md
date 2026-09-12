@@ -1,5 +1,3 @@
-# Events and consumers
-
 Every mutation in Radd appends to one table: the event outbox. This page
 covers declaring an event type, emitting one, and the consumers that read
 them back.

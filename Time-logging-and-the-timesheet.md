@@ -1,5 +1,3 @@
-# Time logging and the timesheet
-
 Time logging records how long work takes. This page covers worklogs, the
 timesheet, and the leave settings the timesheet reads.
 

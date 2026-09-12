@@ -1,5 +1,3 @@
-# Work items
-
 A work item is anything you track in Radd: an epic, an issue, or a subtask.
 This page covers the three levels, the item page, editing, comments, states,
 links, and the rules that decide what you can change.

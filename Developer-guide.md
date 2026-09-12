@@ -1,5 +1,3 @@
-# Developer guide
-
 How Radd is built, and how to extend it. This guide is for a developer who
 writes a plugin, an editor extension or an automation node.
 

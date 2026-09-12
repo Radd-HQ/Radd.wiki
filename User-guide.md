@@ -1,5 +1,3 @@
-# User guide
-
 How to use Radd: the work items, the views, the wiki, and every setting.
 Each page covers one part of the product.
 

@@ -1,5 +1,3 @@
-# Start here
-
 This page defines the words the rest of the guide uses, and walks through
 your first tasks in Radd.
 

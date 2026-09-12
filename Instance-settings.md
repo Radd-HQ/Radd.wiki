@@ -1,5 +1,3 @@
-# Instance settings
-
 Instance settings configure the whole server. This page explains how they
 relate to project settings, how the Settings menu is organized, and where to
 find each group of sections.

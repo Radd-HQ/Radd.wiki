@@ -1,5 +1,3 @@
-# Write a backend plugin
-
 A complete tutorial: build a plugin, load it, and see it run. Every code block
 on this page is real code from the repository, not an invented sample.
 

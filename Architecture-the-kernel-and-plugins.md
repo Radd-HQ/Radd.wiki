@@ -1,5 +1,3 @@
-# Architecture: the kernel and plugins
-
 Radd's server is a kernel plus a set of plugins. This page covers the split
 between them, the plugin contract, and the path one request takes through both.
 

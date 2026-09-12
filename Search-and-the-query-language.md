@@ -1,5 +1,3 @@
-# Search and the query language
-
 Radd gives you three ways to find work, and one query language, **SLQ**,
 that two of them speak. This page is the SLQ reference.
 

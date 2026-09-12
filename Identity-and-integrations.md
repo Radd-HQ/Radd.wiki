@@ -1,5 +1,3 @@
-# Identity and integrations
-
 These Server settings pages connect Radd to the outside world: AI models,
 attachment storage, mail, a directory, SSO, and Jira. Only an administrator
 can open them.

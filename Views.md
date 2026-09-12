@@ -1,5 +1,3 @@
-# Views
-
 A view is a saved query with a display: what items it shows, and how it
 shows them. Every project starts with four views instead of fixed board and
 list pages.

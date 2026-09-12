@@ -1,5 +1,3 @@
-# Cycles and releases
-
 A cycle plans when work happens. A release records what shipped. This page
 covers both, and the pipeline that connects a finished item to a published
 version.

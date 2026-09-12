@@ -1,5 +1,3 @@
-# Write a page editor extension
-
 A page editor extension is a ```` ```radd:<name> ```` fence that renders as a
 live block, in the editor and in the read-only viewer. This page shows how to
 declare one, how its configuration form is generated, and how the editor

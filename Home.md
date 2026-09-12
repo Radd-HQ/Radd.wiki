@@ -1,5 +1,3 @@
-# Radd Documentation
-
 Radd's own documentation. Release notes are generated per version by `scripts/release_notes.py` when a tag is pushed.
 
 ## Pages

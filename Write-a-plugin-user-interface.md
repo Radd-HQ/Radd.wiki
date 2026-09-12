@@ -1,5 +1,3 @@
-# Write a plugin user interface
-
 A plugin's user interface is a separate bundle that the running server loads
 at start-up, with no change to the host code. This page shows the slots you
 can fill, the rules that keep your styling correct, and a worked example

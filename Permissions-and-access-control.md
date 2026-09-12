@@ -1,5 +1,3 @@
-# Permissions and access control
-
 How Radd decides what an actor may do: the permission atom, its scope, and the
 two ways a plugin enforces it. Covers roles, the access-grant framework, and
 service accounts with scoped keys.

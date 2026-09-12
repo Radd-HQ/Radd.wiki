@@ -1,5 +1,3 @@
-# Attachments
-
 An attachment is a file attached to a work item or a page. This page
 covers uploading, the file list, downloading, removing, and who can read
 a file.

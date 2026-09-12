@@ -1,5 +1,3 @@
-# Personal settings
-
 Your personal settings control how you appear in Radd, how sign-in works for
 your account, and your personal API tokens. Open them from **Settings →
 Profile** and **Settings → API tokens**.

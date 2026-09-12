@@ -1,5 +1,3 @@
-# Projects
-
 A project groups work items under one short key. This page covers what a
 project is, how to create one, and who can access it. It also covers what
 a project owns versus what it shares with the rest of the server.

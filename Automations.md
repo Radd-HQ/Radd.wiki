@@ -1,5 +1,3 @@
-# Automations
-
 An automation is a graph of nodes that reacts to an event, a schedule, or a
 button press, and then changes issues, notifies people, or creates work.
 This page covers how to build one, run it, and read what it did.

@@ -1,5 +1,3 @@
-# The application window
-
 The application window has two full-width bands above a sidebar and a
 content area. This page names every part of it.
 

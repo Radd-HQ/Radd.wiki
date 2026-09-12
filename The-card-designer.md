@@ -1,5 +1,3 @@
-# The card designer
-
 The card designer sets which fields show on a board's cards, and where. The
 layout belongs to the view, so everyone who opens the board sees the same
 cards.

@@ -1,5 +1,3 @@
-# Write an automation node
-
 An automation is a graph of nodes that Radd walks when a trigger fires. This
 page covers the node kinds, how a module registers a new type, how a run
 applies its plan, and how to test one.

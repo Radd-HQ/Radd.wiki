@@ -1,5 +1,3 @@
-# Intake forms and the portal
-
 An intake form turns a plain page of fields into a work item. This page
 covers building one, reaching it, and the portal where a signed-in
 requester submits and checks on their own requests.

@@ -1,5 +1,3 @@
-# The wiki
-
 A space holds a tree of pages you write and read inside Radd. This page
 covers spaces, the editor, and everything a page can do: labels, versions,
 links to work items, and public sharing.

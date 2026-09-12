@@ -1,5 +1,3 @@
-# Develop, test and deploy
-
 This page covers running Radd locally: the test suite, migrations, and the
 demo scripts. It also covers how to verify that a UI change renders, and how
 a change reaches the live instance.

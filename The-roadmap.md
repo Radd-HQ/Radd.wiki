@@ -1,5 +1,3 @@
-# The roadmap
-
 The roadmap is a timeline of scheduled work: a bar per item, grouped under
 its epic. Like every other view, it is a saved query with a display.
 

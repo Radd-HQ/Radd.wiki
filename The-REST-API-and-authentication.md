@@ -1,5 +1,3 @@
-# The REST API and authentication
-
 Every module mounts its router under one API prefix. This page covers how to
 authenticate, what an error looks like, and a rule about route order that has
 already caused one production bug.

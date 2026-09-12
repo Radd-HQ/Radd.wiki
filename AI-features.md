@@ -1,5 +1,3 @@
-# AI features
-
 Every AI feature is off until an administrator configures a model provider
 for it. Where a feature touches the editor, you can also turn it off for
 yourself alone, apart from that instance setting.

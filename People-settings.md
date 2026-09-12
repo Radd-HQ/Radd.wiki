@@ -1,5 +1,3 @@
-# People settings
-
 People settings cover accounts and access: who has one, what a service
 account is, how teams group people, and what a role grants. This page
 documents each section field by field.

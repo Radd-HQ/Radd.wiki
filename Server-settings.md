@@ -1,5 +1,3 @@
-# Server settings
-
 The **Server** group in Settings holds the server's read-only deploy status
 and the defaults every project starts from. Only an administrator can open
 these pages.

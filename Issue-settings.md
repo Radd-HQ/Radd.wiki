@@ -1,5 +1,3 @@
-# Issue settings
-
 Issue settings configure how work items behave everywhere on the server —
 their fields, links, labels, cycles, and time logs. This page documents each
 section field by field.

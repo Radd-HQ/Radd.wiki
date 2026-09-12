@@ -1,5 +1,3 @@
-# Notifications and the inbox
-
 Radd tells you about work through notifications: a row in your inbox, and
 sometimes an email. This page covers what triggers one, watchers, the inbox,
 and the channel matrix that controls both.

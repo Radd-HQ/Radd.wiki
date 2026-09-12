@@ -1,5 +1,3 @@
-# The service desk
-
 Radd has no separate project type for a service desk. A project becomes one
 when you turn on the parts that fit — the table below lists them.
 
